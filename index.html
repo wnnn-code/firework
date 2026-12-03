@@ -6,7 +6,7 @@
         <meta charset="UTF-8">
         <style>
             #canvas {
-                border: 3px black solid;
+                border: 3px rgb(255, 255, 255) solid;
                 background-color: rgb(11, 8, 28);
                 touch-action: none;
             }
@@ -48,7 +48,7 @@
             const lines = [];
 
             function beforefirework() {
-                const width = 15 + Math.random()*30;
+                const width = 15 + Math.random()*(canvas.height/12);
 
                 lines.push({
                     x:canvas.width * (0.6*Math.random() + 0.2), y: canvas.height * 1.01,
